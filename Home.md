@@ -1,8 +1,24 @@
-Welcome to the butternuggets wiki!
+Welcome to the Twitching around collaboration board!
 
-echo "# butternuggets" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git remote add origin https://github.com/KimberFox/butternuggets.git
-git push -u origin master
+<head>
+</head>
+<style>
+h2 {
+color: red
+font-size: 12px
+font-family: italic
+}
+</style>
+<body>
+<h1>Twtich</h1>
+<h2>Ideas</h2>
+<p> What are some of the ideas we can think of for the start of my new twitch channel? We need to maintain and increase traffic flow, bring awareness to my page, get people excited about it, etc. </p>
+<ul>Monday Munch</ul>
+<ul>Topic Thursday</ul> 
+<ul>spontaneous streams</ul>
+<ul>pokemon go</ul>
+
+
+
+
+</body>
